@@ -1,0 +1,70 @@
+Nov 21 17:20:45.729 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 21 17:20:45.745 HYPERVISOR: Started on IP = localhost, TCP port = 55545.
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\USER\GNS3\projects\test2\project-files\dynamips 
+Nov 21 17:20:46.231 GENERAL: working_dir=C:\Users\USER\GNS3\projects\test2\project-files\dynamips
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\USER\GNS3\projects\test2\project-files\dynamips\6a2990b6-5a6a-4eac-8220-3d0300ed32d7 
+Nov 21 17:20:46.231 GENERAL: working_dir=C:\Users\USER\GNS3\projects\test2\project-files\dynamips\6a2990b6-5a6a-4eac-8220-3d0300ed32d7
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm create R2 2 c7200 
+Nov 21 17:20:46.231 VM: VM R2 created.
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: c7200 get_mac_addr R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 0 0 C7200-IO-FE 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/USER/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: c7200 set_mac_addr R2 ca02.44d0.0000 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm set_nvram R2 512 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm set_ram R2 512 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 1 0 PA-4T+ 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 2 0 PA-4T+ 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 3 0 PA-4T+ 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 4 0 PA-4T+ 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 5 0 PA-4T+ 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:46.231 HYPERVISOR: exec_cmd: vm slot_add_binding R2 6 0 PA-8T 
+Nov 21 17:20:49.026 HYPERVISOR: exec_cmd: nio create_udp udp-3cdd371d-367b-4c44-b0cc-1dd489e08ba0 20004 127.0.0.1 20005 
+Nov 21 17:20:49.305 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 1 0 udp-3cdd371d-367b-4c44-b0cc-1dd489e08ba0 
+Nov 21 17:20:49.305 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:49.342 HYPERVISOR: exec_cmd: nio create_udp udp-a3d8a4e4-e19d-4c44-a1ef-66fa2b2464f2 20008 127.0.0.1 20009 
+Nov 21 17:20:49.356 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 1 1 udp-a3d8a4e4-e19d-4c44-a1ef-66fa2b2464f2 
+Nov 21 17:20:49.356 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:50.513 HYPERVISOR: exec_cmd: nio create_udp udp-17c1f703-ef88-4b1b-8fc3-acb8de95af8e 20046 127.0.0.1 20047 
+Nov 21 17:20:50.513 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 2 3 udp-17c1f703-ef88-4b1b-8fc3-acb8de95af8e 
+Nov 21 17:20:50.513 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:50.560 HYPERVISOR: exec_cmd: nio create_udp udp-90dac31b-ab6e-4350-9d85-bebc419217bd 20052 127.0.0.1 20053 
+Nov 21 17:20:50.560 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 3 0 udp-90dac31b-ab6e-4350-9d85-bebc419217bd 
+Nov 21 17:20:50.560 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:57.119 HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+Nov 21 17:20:57.137 VM: VM Ghost created.
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/USER/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\USER\GNS3\projects\test2\project-files\dynamips\c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Nov 21 17:20:57.137 HYPERVISOR: exec_cmd: vm start Ghost 
+Nov 21 17:20:57.622 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Nov 21 17:20:57.622 HYPERVISOR: exec_cmd: vm stop Ghost 
+Nov 21 17:20:57.836 VM: VM Ghost shutdown.
+Nov 21 17:20:57.836 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Nov 21 17:20:57.836 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Nov 21 17:20:57.836 VM: VM Ghost destroyed.
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\USER\GNS3\projects\test2\project-files\dynamips\c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg configs\i2_private-config.cfg 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm start R2 
+Nov 21 17:21:28.212 HYPERVISOR: exec_cmd: vm extract_config R2 
+Nov 21 17:22:38.136 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:22:38.136 HYPERVISOR: exec_cmd: vm suspend R2 
+Nov 21 17:22:48.937 HYPERVISOR: exec_cmd: vm get_status R2 
+Nov 21 17:22:48.937 HYPERVISOR: exec_cmd: vm stop R2 
+Nov 21 17:22:49.354 VM: VM R2 shutdown.
+Nov 21 17:22:49.354 HYPERVISOR: exec_cmd: vm extract_config R2 

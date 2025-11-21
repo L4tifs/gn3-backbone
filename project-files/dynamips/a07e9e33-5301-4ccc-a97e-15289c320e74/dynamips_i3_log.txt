@@ -1,0 +1,55 @@
+Nov 21 17:20:46.300 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 21 17:20:46.300 HYPERVISOR: Started on IP = localhost, TCP port = 55548.
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\USER\GNS3\projects\test2\project-files\dynamips 
+Nov 21 17:20:46.818 GENERAL: working_dir=C:\Users\USER\GNS3\projects\test2\project-files\dynamips
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\USER\GNS3\projects\test2\project-files\dynamips\a07e9e33-5301-4ccc-a97e-15289c320e74 
+Nov 21 17:20:46.818 GENERAL: working_dir=C:\Users\USER\GNS3\projects\test2\project-files\dynamips\a07e9e33-5301-4ccc-a97e-15289c320e74
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm create R3 3 c7200 
+Nov 21 17:20:46.818 VM: VM R3 created.
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3 5002 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: c7200 get_mac_addr R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 0 0 C7200-IO-FE 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm set_disk0 R3 0 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm set_exec_area R3 64 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/USER/GNS3/images/IOS/c7200-adventerprisek9-mz.153-3.XB12.image 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: c7200 set_mac_addr R3 ca03.5044.0000 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm set_nvram R3 512 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm set_ram R3 512 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 1 0 PA-4T+ 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 2 0 PA-4T+ 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 3 0 PA-4T+ 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 4 0 PA-4T+ 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 5 0 PA-4T+ 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:46.818 HYPERVISOR: exec_cmd: vm slot_add_binding R3 6 0 PA-8T 
+Nov 21 17:20:49.356 HYPERVISOR: exec_cmd: nio create_udp udp-dddd3e65-6dcb-4c50-b467-4f46ea496314 20010 127.0.0.1 20011 
+Nov 21 17:20:49.658 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 1 1 udp-dddd3e65-6dcb-4c50-b467-4f46ea496314 
+Nov 21 17:20:49.658 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:49.689 HYPERVISOR: exec_cmd: nio create_udp udp-a2d5322f-83ce-4b6f-8006-cfbc57e418bb 20014 127.0.0.1 20015 
+Nov 21 17:20:49.706 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 1 2 udp-a2d5322f-83ce-4b6f-8006-cfbc57e418bb 
+Nov 21 17:20:49.706 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:50.429 HYPERVISOR: exec_cmd: nio create_udp udp-dca577f7-cb80-4c3b-8200-df2e64aa1955 20034 127.0.0.1 20035 
+Nov 21 17:20:50.429 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 2 1 udp-dca577f7-cb80-4c3b-8200-df2e64aa1955 
+Nov 21 17:20:50.429 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:50.460 HYPERVISOR: exec_cmd: nio create_udp udp-1107b1f7-65ea-4670-80a8-dd368eebc025 20038 127.0.0.1 20039 
+Nov 21 17:20:50.460 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 2 2 udp-1107b1f7-65ea-4670-80a8-dd368eebc025 
+Nov 21 17:20:50.460 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm set_ghost_status R3 2 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm set_ghost_file R3 C:\Users\USER\GNS3\projects\test2\project-files\dynamips\c7200-adventerprisek9-mz.153-3.XB12.image-512.ghost 
+Nov 21 17:20:57.852 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:20:57.867 HYPERVISOR: exec_cmd: vm set_config R3 configs\i3_startup-config.cfg configs\i3_private-config.cfg 
+Nov 21 17:20:57.867 HYPERVISOR: exec_cmd: vm start R3 
+Nov 21 17:21:28.210 HYPERVISOR: exec_cmd: vm extract_config R3 
+Nov 21 17:22:38.136 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:22:38.136 HYPERVISOR: exec_cmd: vm suspend R3 
+Nov 21 17:22:48.937 HYPERVISOR: exec_cmd: vm get_status R3 
+Nov 21 17:22:48.937 HYPERVISOR: exec_cmd: vm stop R3 
+Nov 21 17:22:49.354 VM: VM R3 shutdown.
+Nov 21 17:22:49.354 HYPERVISOR: exec_cmd: vm extract_config R3 
